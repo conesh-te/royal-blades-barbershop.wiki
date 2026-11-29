@@ -5,7 +5,7 @@ Esta guía describe paso a paso la operación diaria del sistema Royal Blades Ba
 
 1. Inicio de Sesión (Todos los Perfiles)
 
-1. Abre el navegador web en la Tablet de recepción o computadora y accede a la URL del sistema (por ejemplo: http://localhost:8080/royal-blades/).
+1. Abre el navegador web en la Tablet de recepción o computadora y accede a la URL del sistema (por ejemplo: http://<direccion ip>:8080/royal-blades/).
 2. Ingresa tu Correo Electrónico y Contraseña registrados.
 3. Haz clic en Iniciar Sesión. El sistema validará tus credenciales y redirigirá automáticamente al Panel Principal (Dashboard) mostrando únicamente los módulos autorizados para tu rol.
 
